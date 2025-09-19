@@ -1,0 +1,513 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: black;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-left: -5rem;
+    
+    margin-bottom: -1.5rem; 
+    height: 69px;
+}
+nav .nav{
+    display: flex;
+    align-self: center;
+    gap: 8rem;
+    
+}
+nav .nav .link{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+nav .nav .link a{
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+
+}
+nav .nav .social{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+nav .profile-img{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: gray;
+}
+header{
+    background-image: url(/images/homeImages/bottle\ image.png),
+    url(/images/homeImages/water\ background.png),
+     url(/images/homeImages/blue\ background.png);
+    background-position: bottom right 5%; 
+    height: 1024px;
+    margin-top: 1rem;
+    background-repeat: no-repeat;
+    width: 99vw;
+    display: flex;
+
+}
+header img{
+    width: 1010px;
+    margin-top: -5rem;
+
+
+}
+    
+header .head{
+    padding-left: 8rem;
+    padding-top: 20rem;
+}
+header .head h1{
+    font-size: 40px;
+}
+header .head p{
+    font-size: 25px;
+    color: rgba(47, 47, 47, 1);
+}
+header .get-started{
+    display: flex;
+    align-items: center;
+    padding-left: 13rem;
+    padding-top: 4rem;
+}
+header .get-started button{
+    background-color: rgba(0, 122, 146, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 33px;
+    font-size: 16px;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+header .get-started a button :hover {
+    background-color: white;
+    color: rgba(0, 122, 146, 1);
+}
+.about-home{
+    padding-top: 4rem;
+    background-image: url(/images/main\ back\ img.png);
+    background-repeat: no-repeat;
+    
+}
+.about-home .abt-hm{
+    margin-left: 4rem;
+}
+.about-home h1{
+    font-size: 60px;
+    margin-bottom: 1rem;
+    color: rgba(0, 81, 97, 1);
+
+}
+.about-home p{
+    font-size: 29px;
+    color: rgba(47, 47, 47, 1);
+    margin-bottom: 3rem;
+}
+.about-home .main-home-card{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: space-between;
+     margin-left: 1rem;
+     gap : 4rem;
+}
+.about-home .main-home-card .set1, .set2{
+    display: flex;
+    gap: 2rem;
+}
+
+.about-home a{
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+}
+.about-home .main-home-card a h2{
+    font-size: 20px;
+    margin-bottom: 1rem;
+}
+.about-home .main-home-card a p{
+    font-size: 15px;
+    color: rgba(47, 47, 47, 1);
+}
+.about-home .main-home-card a span{
+    font-size: 10px;
+    color: rgba(47, 47, 47, 1);  
+}
+.about-home .main-home-card img{
+    max-width: 180px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+.about-home .main-home-card .mc{
+   width: 230px;
+   height: 380px;
+   opacity: 1;
+   border-radius: 22.08px;
+   border-width: 1px;
+   box-shadow: 0px 9.66px 20.7px 0px rgba(0, 0, 0, 0.15);
+   background-color: rgba(255, 255, 255, 1);
+   border-color: rgba(0, 0, 0, 0.1);
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   padding: 2rem 2rem;
+
+}
+.about-home .main-home-card .mc .see-more{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: -2rem;
+    margin-bottom: -2rem;
+    margin-right: -6rem;
+}
+.about-home .main-home-card .mc .see-more2{
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    gap: 1rem;
+    margin-top: -2rem;
+    margin-bottom: -4.5rem;
+    margin-right: -6rem;
+}
+.about-home .main-home-card .mc .see-more :hover, .see-more2 :hover{
+    cursor: pointer;
+    text-decoration: underline;
+    color: blue;
+}
+.quick-tricks {
+    display: flex;
+    flex-direction: column;
+    background-image: url(/images/main\ back\ img.png);
+    background-repeat: no-repeat;
+    margin-top: 4rem;
+    padding: 4rem;
+}
+.quick-tricks h1{
+    font-size: 60px;
+    color:  rgba(0, 81, 97, 1);
+    border-bottom: 1px solid black;
+    margin: 0 4rem;
+    padding-top: 3rem;
+}
+.quick-tricks p {
+    font-size: 29px;
+    padding-left: 4rem;
+}
+.quick-tricks .tricks {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 3rem;
+}
+.quick-tricks .tricks img {
+    width: 500px;
+    margin-top: -2rem;
+    margin-left: 2rem;
+}
+.quick-tricks .tricks .trick1, .trick2{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+.quick-tricks .tricks .t1{
+    width: 612px;
+    height: 330px;
+    background-color: rgba(242, 243, 247, 1);
+    border-radius: 27px;
+}
+.quick-tricks .tricks .t1 h6{
+    font-size: 24px;
+    margin-left: 2rem;
+}
+.quick-tricks .tricks .t1 img{
+    border: 1px solid rgba(217, 217, 217, 1);
+    border-radius: 27.67px;
+}
+.quick-tricks .tricks .t2{
+    width: 612px;
+    height: 330px;
+    background-color: rgba(0, 122, 146, 1);
+    border-radius: 27px;
+}
+.quick-tricks .tricks .t2 h6{
+    font-size: 24px;
+    color: white;
+    margin-left: 2rem;
+}
+.quick-tricks .tricks .t2 img{
+    border: 1px solid rgba(217, 217, 217, 0.24);
+    border-radius: 27.67px;
+}
+.how{
+    display: flex;
+    flex-direction: column;
+    background-image: url(/images/main\ back\ img.png);
+    background-repeat: no-repeat;
+    margin-top: 4rem;
+    /* padding: 4rem; */
+    
+
+}
+.how h1{
+    font-size: 60px;
+    color:  rgba(0, 81, 97, 1);
+    border-bottom: 1px solid black;
+    margin: 0 4rem;
+    padding-top: 3rem;
+}
+.how p{
+    font-size: 29px;
+    padding-left: 4rem;
+}
+.how .how-cards a{
+    text-decoration: none;
+    color: black;
+}
+.how .how-cards a :hover{
+    text-decoration: underline;
+    color: rgba(0, 81, 97, 1);
+}
+.how .how-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 3rem;
+}
+.how .how-cards a small{
+    margin-left: 76rem;
+}
+.how .hc{
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scroll-margin: x mandatory;
+        scroll-behavior: smooth;
+        margin-left: 9rem;
+}
+.how .hc .img1 {
+        flex: 0 0 auto;
+        width: calc(100vw / 3 - 2rem);
+}
+.how .hc .img1 img{
+    width: 400px;
+    height: 500px;
+}
+.tips{
+    display: flex;
+    flex-direction: column;
+    background-image: url(/images/main\ back\ img.png);
+    background-repeat: no-repeat;
+    margin-top: 4rem;
+    padding: 4rem;
+}
+.tips h1{
+    font-size: 60px;
+    color:  rgba(0, 81, 97, 1);
+    border-bottom: 1px solid black;
+    margin: 0 4rem;
+    padding-top: 3rem;
+}
+.tips p{
+    font-size: 29px;
+    padding-left: 4rem;
+    margin-bottom: 7rem;
+}
+.tips a{
+    text-decoration: none;
+    color: black;
+}
+.tips a small{
+    margin-left: 70rem;
+}
+.tips a :hover{
+    text-decoration: underline;
+    color: rgba(0, 81, 97, 1);
+}
+.tips .tc {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scroll-margin: x mandatory;
+    scroll-behavior: smooth;
+    margin-left: 9rem;
+    height: 500px;
+}
+.tips .tc .tc1{
+    border-radius: 35px;
+    box-shadow: 0px 9.51px 19.02px 0px rgba(0, 0, 0, 0.25);
+    background-color: rgba(255, 255, 255, 1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.tips .tc a {
+    text-decoration: none;
+}
+.tips .tc a :hover{
+    text-decoration: underline;
+    color: rgba(0, 81, 97, 1);
+}
+.tips .tc a .tc1 h6{
+    font-size: 30px;
+    color: black;
+    margin-top: -0.2rem;
+    margin-bottom: -0.2rem;
+    padding: 5px;
+    
+}
+.tips .tc a .tc1 span{
+    font-size: 22px;
+    color: rgba(47, 47, 47, 1);
+    margin-top: -0.2rem;
+}
+.tips .tc .tc1 img{
+    border-radius: 30px;
+}
+.tips .tc a .tc1 .like{
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    margin-left: 6rem;
+    gap: 1rem;
+    padding: 2rem;
+}
+.tips .tc a .tc1 .like img{
+    margin-top: 0.5rem;
+    margin-right: 1rem;
+    border-radius: 0px;
+}
+footer{
+    background-color: rgba(216, 239, 255, 1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 2rem;
+    margin-top: 4rem;
+    flex-direction: column;
+}
+footer a{
+    text-decoration: none;
+    color: rgba(47, 47, 47, 1);
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+footer p{
+    font-size: 25px;
+    font-weight:300;
+    color: rgba(47, 47, 47, 1);
+}
+footer h5{
+    font-size: 25px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: -rem;
+
+} 
+footer .footer-t{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    border-bottom: 1px solid rgba(47, 47, 47, 0.2);
+    padding-bottom: 2rem;
+
+}  
+footer .foot-link{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: -1.5rem;
+
+}
+footer .foot-link .foot-links{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+}
+footer .foot-link .foot-links h5{
+    border-right: 2px solid rgba(47, 47, 47, 0.2);
+    padding-right: 3rem;
+    text-align: left;
+}
+.foot-social{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+}
+.foot-social .sm{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.foot-social .d-btn{
+    display: flex;
+    align-items: center;
+}
+.foot-social .d-btn a button{
+    background-color: rgba(35, 54, 68, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    height: 30px; 
+    width: 100px;
+   
+}
+.foot-social .d-btn a button span{
+    font-size: 7px;
+    font-weight: lighter;
+    margin-top: -9px;
+}
+.foot-social .d-btn a button h6{
+    font-size: 8px;
+    margin-top: -6px;
+    margin-bottom: -1px
+}
+.footer-b{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    gap: 20rem;
+    margin-top: -3rem;
+}
+.footer-b .policy{
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+
+
+
+
+

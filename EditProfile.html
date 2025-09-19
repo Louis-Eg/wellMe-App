@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/editProfile.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=Playwrite+CA:wght@100..400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+Bubbles&family=Train+One&family=Whisper&display=swap" rel="stylesheet">
+
+    <title>Setup Profile</title>
+</head>
+<body>
+    <nav>
+        <a href="/index.html"><img src="/images/signupImages/arrow-left.png" alt=""></a>
+        <h5>Edit Profile</h5>
+    </nav>
+    <header>
+        <div class="profileImg"></div>
+    </header>
+    <form action="" method="post" enctype="multipart/form-data">
+        <div class="uploadImg">
+            <label for="uploadImg">Edit Image</label>
+            <input type="file" id="uploadImg" accept="image/*">
+        </div>
+        <div class="names">
+            <div class="first-name">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" placeholder="First Name">
+            </div>
+            <div class="last-name">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" placeholder="Last Name">
+            </div>
+        </div>
+        <div class="contact">
+            <div class="email">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Email">
+            </div>
+            <div class="phone">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" placeholder="Phone">
+            </div>
+        </div>
+        <div class="address">
+            <label for="address">Address</label>
+            <textarea id="address" placeholder="Address" rows="5"></textarea>
+        </div>
+        <div class="location">
+            <div class="city">
+                <label for="city">City</label>
+                <select name="city" id="city">
+                 <option value="">Select City</option>
+                 <option value="Lagos">Lagos</option>
+                 <option value="Abuja">Abuja</option>
+                 <option value="Kano">Kano</option>
+                 <option value="Port Harcourt">Port Harcourt</option>
+                 <option value="Ibadan">Ibadan</option>
+                 <option value="Kaduna">Kaduna</option>
+                 <option value="Maiduguri">Uyo</option>
+                 <option value="Benin City">Benin City</option>
+                </select>
+            </div>
+            <div class="state">
+                <label for="state">State</label>
+                <select name="state" id="state">
+                 <option value="">Select State</option>
+                 <option value="Lagos">Lagos</option>
+                 <option value="Abuja">FCT</option>
+                 <option value="Kano">Kano</option>
+                 <option value="Port Harcourt">Rivers</option>
+                 <option value="Ibadan">Oyo</option>
+                 <option value="Kaduna">Kaduna</option>
+                 <option value="Maiduguri">Akwa Ibom</option>
+                 <option value="Benin City">Edo</option>
+                </select>
+            </div>
+        </div>
+        <div class="bio">
+            <label for="bio">Bio</label>
+            <textarea id="bio" placeholder="Bio" rows="5"></textarea>
+        </div>
+        <div class="gender">
+            <div class="gender-select">
+                <label for="gender">Gender</label>
+                <select name="gender" id="gender">
+                 <option value="" disabled selected>Select Gender</option>
+                 <option value="male">Male</option>
+                 <option value="female">Female</option>
+                </select>
+            </div>
+            <div class="age">
+               <label for="age">Date of Birth</label>
+               <input type="date" id="age" placeholder="Age">
+            </div>
+        </div>
+        
+        <div class="preference">
+            <label for="preference">Preference</label>
+            <select name="preference" id="preference">
+             <option value="" disabled selected>Select Preference(s)</option>
+             <option value="nutrition">Nutrition</option>
+             <option value="fitness">Fitness</option>
+             <option value="mental_health">Mental Health</option>
+             <option value="hygeine">Hygeine</option>
+             <option value="rest">Rest</option>
+            </select>
+        </div>
+         <button>Edit Profile</button>
+        
+        
+    </form>
+    <footer>
+        <div class="footer-t">
+            <div class="foot-logo">
+                <a href="/index.html"><img src="/images/logo 2.png" alt="WellMe"></a>
+                <p>Your daily guide <br> to better health</p>
+            </div>
+            <div class="foot-link">
+                <div class="foot-links">
+                    <h5>Contact</h5>
+                    <a href="/home.html">Home</a>
+                    <a href="">About Us</a>
+                    <a href="">Contact</a>
+                </div>
+                 <div class="foot-links">
+                    <h5>Features</h5>
+                    <a href="">Daily Insight</a>
+                    <a href="">Log Symptoms</a>
+                    <a href="">Quick Tips</a>
+                </div>
+                 <div class="foot-links">
+                    <h5>Support</h5>
+                    <a href="">FAQs</a>
+                    <a href="">Privacy Policy</a>
+                    <a href="">Terms of Service</a>
+                </div>
+            </div>
+            <div class="foot-social">
+                <div class="sm">
+                    <a href="https://facebook.com/"><img src="/images/Facebook (1).png" alt="ig"></a>
+                    <a href="https://instagram.com/"><img src="/images/Instagram (1).png" alt="fb"></a>
+                    <a href="https://x.com/"><img src="/images/X (2).png" alt="x"></a>
+                </div>
+                <div class="d-btn">
+                    <a href="">
+                        <button>
+                            <img src="/images/small apple.png" alt="">
+                            <div>
+                                <span>Download on the</span>
+                                <h6>App Store</h6>
+
+                            </div>
+                        </button>
+                    </a>
+    
+                    <a href="">
+                        <button>
+                            <img src="/images/Google Play small.png" alt="">
+                            <div>
+                                <span>Get it on</span>
+                                <h6>Google Play</h6>
+                            </div>
+                            
+
+                        </button>
+                    </a>
+
+                </div>
+                
+            </div>
+        </div>
+        <hr>
+        <div class="footer-b">
+            <p>© 2024 WellMe. All rights reserved.</p>
+            <div class="policy">
+                <a href=""><p>Terms of Service</p></a>
+                <a href=""><p>Privacy Policy</p></a>
+            </div>
+        </div>
+    </footer>
+    <script src="/wellMeAuth.js"></script>
+    <script src="/app.js"></script>
+
+</body>
+</html>
+    
+</body>
+</html>

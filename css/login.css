@@ -1,0 +1,110 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: rgba(0, 81, 97, 1);
+}
+.signUp{
+    display: flex;
+    align-items: center;
+}
+.signUp .intro{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    padding: 3rem 2rem;
+    background-color: rgba(244, 248, 251, 1);
+    border-radius: 30px;
+
+}
+.signUp .intro .nav{
+    margin-left: -32rem;
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.signUp .intro .text{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-left: 6rem;
+}
+.signUp .intro .text h6{
+    font-size: 45px;
+    color: rgba(0, 81, 97, 1);
+    margin-bottom: -1rem;
+    margin-top: -1rem;
+}
+.signUp .intro span{
+    font-size: 35px;
+    color: rgba(0, 81, 97, 1);
+}
+.signUp .intro p{
+    font-size: 24px;
+    color: rgba(0, 81, 97, 1);
+    
+}
+.signUp .form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    margin-left: 2rem;
+    
+}
+.signUp .form span{
+    font-size: 35px;
+    color: rgba(0, 81, 97, 1);
+    margin-top: 10rem;
+}
+.signUp .form form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: left;
+    gap: 4rem;
+}
+.signUp .form form .form-item{
+    display: flex;
+    flex-direction: column;
+}
+.signUp .form form input{
+    border-radius: 8px;
+    background-color: rgba(240, 239, 239, 1);
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 16px;
+    height: 44px;
+    width: 317px;
+}
+.signUp .form form label{
+    font-size: 20px;
+    color: rgba(23, 43, 53, 1);
+}
+
+.signUp .form form button{
+    background-color: rgba(23, 43, 53, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+    margin-left: -13rem;
+    width: 166px;
+    height: 50px;
+
+}
+.signUp .form a{
+    text-decoration: none;
+    color: rgba(23, 43, 53, 1);
+    font-size: 20px;
+    margin-top: 80rem;
+    margin-left: 20rem;
+    margin-right:-5rem ;
+    
+}
+.signUp .form a:hover{
+    text-decoration: underline;
+}

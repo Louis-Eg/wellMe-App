@@ -1,0 +1,381 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: black;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 1rem;
+    margin-left: -5rem;
+    
+    margin-bottom: -1.5rem; 
+    height: 69px;
+}
+nav .nav{
+    display: flex;
+    align-self: center;
+    gap: 8rem;
+    
+}
+nav .nav .link{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+}
+nav .nav .link a{
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+
+}
+nav .nav .social{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+nav button{
+     width: 152px;
+     height: 39px;
+     opacity: 1;
+     border-radius: 999px;
+     border-width: 2px;
+     font-size: 18px;
+     font-family: "Poppins", sans-serif;
+     cursor: pointer;
+     margin-right: -4rem;
+
+}
+header{
+    background-image: url(/images/head\ back-img.png);
+    height: 647px;
+    margin-top: 1rem;
+    background-repeat: no-repeat;
+    width: 99vw;
+}
+header .head{
+    padding-left: 8rem;
+    padding-top: 10rem;
+}
+header .head h1{
+    font-size: 40px;
+}
+header .head p{
+    font-size: 18px;
+    color: rgba(47, 47, 47, 1);
+}
+header .get-started{
+    display: flex;
+    align-items: center;
+    padding-left: 8rem;
+    padding-top: 4rem;
+}
+header .get-started button{
+    background-color: rgba(0, 122, 146, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 33px;
+    font-size: 16px;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+}
+.about-us{
+    padding-top: 4rem;
+    background-image: url(/images/main\ back\ img.png);
+    background-repeat: no-repeat;
+}
+.about-us .abt{
+    margin-left: 4rem;
+}
+.about-us h1{
+    font-size: 60px;
+    margin-bottom: 1rem;
+    color: rgba(0, 81, 97, 1);
+
+}
+.about-us p{
+    font-size: 29px;
+    color: rgba(47, 47, 47, 1);
+    margin-bottom: 3rem;
+}
+.about-us .main-card{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 3rem;
+    padding: 4.5rem 8rem;
+}
+.about-us a{
+    text-decoration: none;
+    color: black;
+    font-family: "Poppins", sans-serif;
+}
+.about-us .main-card a h2{
+    font-size: 18px;
+    margin-bottom: 1rem;
+}
+.about-us .main-card a p{
+    font-size: 14px;
+    color: rgba(47, 47, 47, 1);
+}
+.about-us .main-card img{
+    max-width: 220px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1.5rem;
+}
+.about-us .main-card .mc{
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 16px;
+    width: 217px;
+    height: 301px;
+    box-shadow: 0px 5.73px 12.27px 0px rgba(0, 0, 0, 0.15);
+}
+.setup {
+    display: flex;
+    flex-direction: column;
+    padding-left: 7rem;
+    background-image:url(/images/Ellipse\ 130\ \(1\).png);
+    background-repeat: no-repeat;
+}
+.setup h1{
+    font-size: 60px;
+    color: rgba(0, 81, 97, 1);
+    margin-bottom: 1rem;
+}
+.setup p{
+    font-size: 29px;
+    color: rgba(47, 47, 47, 1);
+    
+}
+.setup .step{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+.setup .step .st{
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    
+}
+.setup .step .st p{
+    font-size: 33px;
+}
+.download{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 13rem;
+    background-image: url(/images/Vector\ 93.png), url(/images/Vector\ 95.png), url(/images/Vector\ 96.png), url(/images/Vector\ 94.png);
+    background-repeat: no-repeat;
+    background-position: left bottom, left bottom, right top, right top;
+
+}
+.download .details{
+    padding-left: 4rem;
+    margin-top: -20rem;
+    text-align: center;
+}
+.download h1{
+    font-size: 39px;
+    color: rgba(0, 81, 97, 1);
+    margin-bottom: 1rem;
+}
+.download p{
+    font-size: 18px;
+    color: rgba(47, 47, 47, 1);
+    margin-bottom: 2rem;
+}
+.download .app{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 10rem;
+}
+.download .app a{
+    text-decoration: none;
+    color: white;
+    font-family: "Poppins", sans-serif;
+}
+.download .app a button{
+    background-color: rgba(35, 54, 68, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    border: none;
+    padding: 8px 8px;
+    cursor: pointer;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    height: 57px; ;
+    width: 172px;
+    gap: 1rem;
+}
+.download .app a button span{
+    font-size: 12px;
+    font-weight: lighter;
+}
+.download .app a button h6{
+    font-size: 14px;
+    margin-top: -6px;
+    margin-bottom: -6px;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: -0.5rem 1rem;
+    background: linear-gradient(128.21deg, #00252C 7.62%, #007A92 60.88%);
+    border-radius: 26px;
+    padding-top: 5rem;
+
+}
+.hero .hero-content h1{
+    font-size: 50px;
+    color: white;
+    padding-left: 5rem;
+}
+.hero .hero-content p{
+    font-size: 18px;
+    color: white;
+    margin-bottom: 2rem;
+}
+.hero .hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    text-align: left;
+    gap: 2rem;
+}
+.hero .hero-content button{
+    background-color: rgba(0, 122, 146, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 33px;
+    font-size: 16px;
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    width: 214px;
+    height: 64px;
+    box-shadow: 0px 4px 6.6px 0px rgba(0, 0, 0, 0.25);
+
+}
+footer{
+    background-color: rgba(216, 239, 255, 1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 2rem;
+    margin-top: 4rem;
+    flex-direction: column;
+}
+footer a{
+    text-decoration: none;
+    color: rgba(47, 47, 47, 1);
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+footer p{
+    font-size: 25px;
+    font-weight:300;
+    color: rgba(47, 47, 47, 1);
+}
+footer h5{
+    font-size: 25px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: -rem;
+
+} 
+footer .footer-t{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    border-bottom: 1px solid rgba(47, 47, 47, 0.2);
+    padding-bottom: 2rem;
+
+}  
+footer .foot-link{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: -1.5rem;
+
+}
+footer .foot-link .foot-links{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+}
+footer .foot-link .foot-links h5{
+    border-right: 2px solid rgba(47, 47, 47, 0.2);
+    padding-right: 3rem;
+    text-align: left;
+}
+.foot-social{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+}
+.foot-social .sm{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.foot-social .d-btn{
+    display: flex;
+    align-items: center;
+}
+.foot-social .d-btn a button{
+    background-color: rgba(35, 54, 68, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    height: 30px; 
+    width: 100px;
+   
+}
+.foot-social .d-btn a button span{
+    font-size: 7px;
+    font-weight: lighter;
+    margin-top: -9px;
+}
+.foot-social .d-btn a button h6{
+    font-size: 8px;
+    margin-top: -6px;
+    margin-bottom: -1px
+}
+.footer-b{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    gap: 20rem;
+    margin-top: -3rem;
+}
+.footer-b .policy{
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}

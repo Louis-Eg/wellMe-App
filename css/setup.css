@@ -1,0 +1,216 @@
+body{
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    color: rgba(0, 81, 97, 1);
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+nav h5{
+    font-size: 55px;
+    font-weight: bold;
+}
+header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+}
+header .profileImg {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    background-color:rgba(217, 217, 217, 1);
+    
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 3rem;
+    background-image: url(/images/signupImages/ring\ 1.png), url(/images/signupImages/ring\ 2.png);
+}
+form label{
+    font-size: 20px;
+    color: rgba(23, 43, 53, 1);
+}
+form input{
+    width: 470px;
+    height: 50px;
+    border: 1px solid rgba(66, 192, 227, 1);
+    border-radius: 10px;
+    padding-left: 1rem; 
+}
+form .names, .contact, .location, .gender{
+    display: flex;
+    gap: 2rem;
+}
+form .first-name, .last-name, .email, .phone, .address, .bio, .gender-select, .age, .city, .state, .preference{
+    display: flex;
+    flex-direction: column;
+}
+form .uploadImg{
+    display: flex;
+    flex-direction: column;
+    margin-left: 15rem;
+}
+form .uploadImg input{
+    border: none;
+}
+form label{
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 30px;
+
+}
+form textarea{
+    width: 1000px;
+    height: 100px;
+    border: 1px solid rgba(66, 192, 227, 1);
+    
+    padding-left: 1rem;
+}
+form select {
+    width: 470px;
+    height: 50px;
+    border: 1px solid rgba(66, 192, 227, 1);
+    border-radius: 10px;
+    padding-left: 1rem; 
+}
+form button{
+    background-color: white;
+    font-family:"Poppins", sans-serif;
+    color: rgba(23, 43, 53, 1);
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    margin-top: 2rem;
+    margin-left: -45rem;
+    width: 276px;
+    height: 70px;
+    border: 1px solid rgba(66, 192, 227, 1);
+    border-radius: 10px;
+}
+form button:hover{
+    background-color: rgba(23, 43, 53, 1);
+    color: white;
+}
+footer{
+    background-color: rgba(216, 239, 255, 1);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 2rem;
+    margin-top: 4rem;
+    flex-direction: column;
+}
+footer a{
+    text-decoration: none;
+    color: rgba(47, 47, 47, 1);
+    font-family: "Poppins", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+footer p{
+    font-size: 25px;
+    font-weight:300;
+    color: rgba(47, 47, 47, 1);
+}
+footer h5{
+    font-size: 25px;
+    font-weight: 400;
+    color: black;
+    margin-bottom: -rem;
+
+} 
+footer .footer-t{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+    border-bottom: 1px solid rgba(47, 47, 47, 0.2);
+    padding-bottom: 2rem;
+
+}  
+footer .foot-link{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-top: -1.5rem;
+
+}
+footer .foot-link .foot-links{
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+
+}
+footer .foot-link .foot-links h5{
+    border-right: 2px solid rgba(47, 47, 47, 0.2);
+    padding-right: 3rem;
+    text-align: left;
+}
+.foot-social{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-direction: column;
+}
+.foot-social .sm{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.foot-social .d-btn{
+    display: flex;
+    align-items: center;
+}
+.foot-social .d-btn a button{
+    background-color: rgba(35, 54, 68, 1);
+    font-family:"Poppins", sans-serif;
+    color: white;
+    border-radius: 7px;
+    font-size: 14px;
+    border: none;
+    padding: 2px 4px;
+    cursor: pointer;
+    margin-right: 1rem;
+    display: flex;
+    align-items: center;
+    height: 30px; 
+    width: 100px;
+   
+}
+.foot-social .d-btn a button span{
+    font-size: 7px;
+    font-weight: lighter;
+    margin-top: -9px;
+}
+.foot-social .d-btn a button h6{
+    font-size: 8px;
+    margin-top: -6px;
+    margin-bottom: -1px
+}
+.footer-b{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2rem 0;
+    gap: 20rem;
+    margin-top: -3rem;
+}
+.footer-b .policy{
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+}
+
+
